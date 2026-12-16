@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS ARMY Study Café 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>💜 BTS ARMY Study Café</h1>
+        <p>Study hard, dream big, and shine like a star!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="members">
+            <h2>Your Study Partners ✨</h2>
+
+            <div class="member-list" id="memberList">
+                <button class="member active" data-name="RM">
+                    <span class="avatar rm">🐨</span>
+                    RM
+                </button>
+
+                <button class="member" data-name="Jin">
+                    <span class="avatar jin">🦙</span>
+                    Jin
+                </button>
+
+                <button class="member" data-name="SUGA">
+                    <span class="avatar suga">🐱</span>
+                    SUGA
+                </button>
+
+                <button class="member" data-name="j-hope">
+                    <span class="avatar hope">🐿️</span>
+                    j-hope
+                </button>
+
+                <button class="member" data-name="Jimin">
+                    <span class="avatar jimin">🐥</span>
+                    Jimin
+                </button>
+
+                <button class="member" data-name="V">
+                    <span class="avatar v">🐻</span>
+                    V
+                </button>
+
+                <button class="member" data-name="Jung Kook">
+                    <span class="avatar jk">🐰</span>
+                    Jung Kook
+                </button>
+            </div>
+        </section>
+
+        <section class="timer-card">
+
+            <div class="character" id="character">
+                <div class="character-face" id="characterFace">🐨</div>
+                <h2 id="characterName">RM is studying with you!</h2>
+                <p id="characterMessage">
+                    Let's focus together, ARMY! 💜
+                </p>
+            </div>
+
+            <div class="timer-modes">
+                <button class="mode active" data-time="25" data-mode="Focus">
+                    Focus
+                </button>
+                <button class="mode" data-time="5" data-mode="Short Break">
+                    Short Break
+                </button>
+                <button class="mode" data-time="15" data-mode="Long Break">
+                    Long Break
+                </button>
+            </div>
+
+            <div class="timer" id="timer">25:00</div>
+
+            <div class="progress-track">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn">▶ Start</button>
+                <button id="pauseBtn">⏸ Pause</button>
+                <button id="resetBtn">↻ Reset</button>
+            </div>
+
+            <p id="status">Ready to study? Let's go! 💜</p>
+
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>🌟</span>
+                <h2 id="sessions">0</h2>
+                <p>Sessions completed</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🔥</span>
+                <h2 id="streak">0</h2>
+                <p>Study streak</p>
+            </div>
+
+            <div class="stat-card">
+                <span>💜</span>
+                <h2 id="minutes">0</h2>
+                <p>Minutes studied</p>
+            </div>
+        </section>
+
+        <section class="quote">
+            <h3>💌 A Little ARMY Motivation</h3>
+            <p id="quoteText">
+                Believe in yourself. You are doing amazing!
+            </p>
+            <button id="quoteBtn">New Motivation ✨</button>
+        </section>
+
+    </main>
+
+    <footer>
+        Made with 💜 for ARMY | BTS Study Café
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
